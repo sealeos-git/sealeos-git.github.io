@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hai Lei Resume · AI Product Manager &amp; AI Application Development</title>
+<title>Hai Lei · AI Product Manager Resume</title>
 <style>
 :root{
   --navy:#0e2a47;
@@ -56,17 +56,18 @@ ul{list-style:none}
 }
 .topnav nav a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
 .btn-print{
-  border:1px solid var(--accent);background:var(--accent);color:#fff;
+  display:inline-block;border:1px solid var(--accent);background:var(--accent);color:#fff;
   font-family:inherit;font-size:13px;padding:6px 14px;border-radius:6px;cursor:pointer;
-  transition:background .2s;
+  transition:background .2s;text-decoration:none;line-height:1.4;text-align:center;white-space:nowrap;
 }
-.btn-print:hover{background:#1858c4}
+.btn-print:hover{background:#1858c4;color:#fff;text-decoration:none}
 .btn-lang{
   display:inline-block;border:1px solid var(--accent);background:#fff;color:var(--accent);
   font-family:inherit;font-size:13px;padding:6px 14px;border-radius:6px;cursor:pointer;
   transition:background .2s;text-decoration:none;line-height:1.4;
 }
 .btn-lang:hover{background:var(--accent-soft);text-decoration:none}
+.btn-print:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .nav-icons{display:inline-flex;align-items:center;gap:2px}
 .nav-icon{
   display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
@@ -74,7 +75,7 @@ ul{list-style:none}
 }
 .nav-icon:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
 .nav-icon svg{display:block;width:20px;height:20px;fill:currentColor}
-.btn-print:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
 
 /* ---------- Hero ---------- */
 .hero{
@@ -103,6 +104,18 @@ ul{list-style:none}
 .contact-item{background:rgba(14,42,71,.55);padding:13px 18px;display:flex;align-items:center;gap:10px;font-size:13.5px}
 .contact-item .ico{flex:none;width:18px;height:18px;color:#7db4ff}
 .contact-item b{color:rgba(255,255,255,.6);font-weight:400;margin-right:4px}
+.phone-val{letter-spacing:.4px;font-variant-numeric:tabular-nums}
+.phone-toggle{
+  margin-left:auto;flex:none;cursor:pointer;font-family:inherit;
+  background:rgba(125,180,255,.16);color:#9cc6ff;
+  border:1px solid rgba(125,180,255,.38);border-radius:11px;
+  padding:2px 10px;font-size:11px;line-height:1.7;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.phone-toggle:hover{background:#7db4ff;color:#0e2a47;border-color:#7db4ff}
+.phone-toggle:focus-visible{outline:2px solid #7db4ff;outline-offset:2px}
+footer .phone-toggle{margin-left:6px;background:rgba(125,180,255,.12);color:#7db4ff;border-color:rgba(125,180,255,.3);padding:1px 8px;font-size:10.5px}
+footer .phone-toggle:hover{background:#7db4ff;color:#0e2a47}
 .available{
   margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;
   background:rgba(14,154,167,.25);border:1px solid rgba(94,234,212,.4);
@@ -222,6 +235,7 @@ footer .fline{margin-top:6px}
 /* ---------- Responsive ---------- */
 @media (max-width:860px){
   .hero h1{font-size:32px}
+  .nav-icons{display:none}
   .contact-grid{grid-template-columns:repeat(2,1fr)}
   .strength-grid{grid-template-columns:1fr}
   .topnav nav{display:none}
@@ -232,79 +246,52 @@ footer .fline{margin-top:6px}
   .contact-grid{grid-template-columns:1fr}
   .proj-card,.tl-card,.strength-card,.edu-card,.train-card{padding:18px}
   .hero h1{font-size:28px;letter-spacing:2px}
-  .nav-icon{width:34px;height:34px}
-  .nav-icon svg{width:17px;height:17px}
 }
 
 /* ---------- Print ---------- */
-@media (max-width:560px){
-  .topnav-inner{height:auto;min-height:52px;flex-wrap:wrap;padding:8px 12px;gap:6px}
-  .brand{flex:1 1 100%;margin-right:0;font-size:14px;letter-spacing:.5px}
-  .btn-lang,.btn-print{font-size:12.5px;padding:5px 12px}
-  .nav-icons{margin-left:auto;gap:0}
-  .hero .role{font-size:14px;letter-spacing:1px;padding:4px 12px}
-  .available{font-size:12.5px;padding:5px 12px}
-  .proj-body li,.edu-body p,.train-list li,.strength-card p,.tl-card p,footer .fline{overflow-wrap:break-word}
-}
-/* ---------- 电话显示/隐藏 ---------- */
-.phone-full{display:none}
-.phone-on .phone-mask{display:none}
-.phone-on .phone-full{display:inline}
-.phone-toggle{margin-left:8px;flex:none;flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;padding:0;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.08);color:#e2eafa;border-radius:50%;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.phone-toggle svg{width:15px;height:15px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.phone-toggle .ico-eye{display:none}
-.phone-on .phone-toggle .ico-eye{display:block}
-.phone-on .phone-toggle .ico-eye-off{display:none}
-.phone-toggle:hover{background:rgba(125,180,255,.18);color:#7db4ff;border-color:rgba(125,180,255,.7)}
-.phone-toggle:focus-visible{outline:2px solid #7db4ff;outline-offset:2px}
 @media print{
-  @page{size:A4;margin:10mm 12mm}
-  html,body{background:#fff}
-  body{font-size:9.5pt;line-height:1.45;color:var(--ink)}
-  .topnav,.nav-icons,.btn-print,.btn-lang,.available,.phone-toggle{display:none !important}
-  .phone-mask{display:none !important}
-  .phone-full{display:inline !important}
+  @page{size:A4;margin:14mm 13mm}
+  body{background:#fff;font-size:11.5px;line-height:1.55}
+  .topnav,.nav-icons,.btn-print,.available{display:none !important}
+  .phone-toggle{display:none !important}
+  .phone-val{letter-spacing:0}
   html{scroll-padding-top:0}
-  main{max-width:100%;padding:0;margin:0}
-  p,li{orphans:2;widows:2}
-  section{margin:0 0 6mm;break-inside:auto;page-break-inside:auto}
-  .sec-head{margin-bottom:3px;break-after:avoid;page-break-after:avoid}
-  .sec-head h2{font-size:12pt}
-  .sec-head h2::before{height:12pt;width:4px}
-  .sec-head .en{font-size:7.6pt}
   .hero{background:none;color:var(--ink)}
   .hero::after{display:none}
-  .hero-inner{padding:0 0 3px;max-width:100%}
-  .hero h1{font-size:19pt;color:var(--navy);letter-spacing:2px}
-  .hero .role{font-size:9pt;color:var(--ink);border-color:var(--line);padding:2px 10px;margin-top:4px}
-  .hero .tagline{display:none}
-  .contact-grid{margin-top:5px;background:var(--line);border-color:var(--line);grid-template-columns:repeat(3,1fr)}
-  .contact-item{background:#fff;padding:2px 8px;font-size:8.2pt;color:var(--ink)}
-  .contact-item .ico{color:var(--accent);width:10px;height:10px}
+  .hero-inner{padding:0 0 8px;max-width:100%}
+  .hero h1{font-size:26px;color:var(--navy);letter-spacing:2px}
+  .hero .role{font-size:12.5px;color:var(--ink);border-color:var(--line);padding:2px 12px;margin-top:8px}
+  .hero .tagline{display:block;font-size:10.5px;color:var(--muted);margin-top:6px}
+  .contact-grid{margin-top:14px;background:var(--line);border-color:var(--line)}
+  .contact-item{background:#fff;padding:5px 10px;font-size:10.5px;color:var(--ink)}
+  .contact-item .ico{color:var(--accent)}
   .contact-item b{color:var(--muted)}
-  .contact-item a{color:var(--ink)}
-  .strength-grid{grid-template-columns:1fr 1fr;gap:4mm}
-  .strength-card,.proj-card,.tl-card,.edu-card,.train-card{box-shadow:none;border:1px solid var(--line);padding:3.2mm 3.6mm;break-inside:avoid;page-break-inside:avoid}
-  .strength-card h3{font-size:9.4pt;margin-bottom:1px}
-  .strength-card .num{width:16px;height:16px;font-size:8.4pt}
-  .strength-card p,.proj-body li,.tl-sub li,.edu-body,.train-list{font-size:9pt;line-height:1.42}
-  .proj-list{gap:4mm}
-  .proj-head{margin-bottom:2px}
-  .proj-head h3{font-size:9.6pt}
-  .proj-body li,.tl-sub li{margin-top:1px;padding-left:12px;break-inside:avoid}
-  .proj-date{font-size:7.6pt;padding:1px 5px}
-  .timeline{padding-left:15px}
-  .timeline::before{left:3px}
-  .tl-item{margin-bottom:4mm;break-inside:avoid;page-break-inside:avoid}
-  .tl-item::before{left:-17px;width:8px;height:8px;border-width:2px;top:4px}
-  .tl-head h3{font-size:9.4pt}
-  .tl-company{margin:2px 0}
-  .tl-sub .label{margin:3px 0 1px}
-  footer{background:none;color:var(--muted);padding:4px 0 0;font-size:7.6pt;border-top:1px solid var(--line);margin-top:4px}
+  main{padding:0;max-width:100%}
+  section{margin-bottom:14px}
+  .sec-head{break-after:avoid;break-inside:avoid}
+  .sec-head{margin-bottom:8px}
+  .sec-head h2{font-size:15px}
+  .sec-head h2::before{height:15px;width:4px}
+  .strength-grid{gap:8px}
+  .strength-card,.proj-card,.tl-card,.edu-card,.train-card{
+    box-shadow:none;border:1px solid var(--line);padding:10px 12px;break-inside:avoid;
+  }
+  .strength-card h3{font-size:12px;margin-bottom:2px}
+  .strength-card p,.proj-body li,.tl-sub li,.edu-body,.train-list{font-size:10.8px}
+  .strength-card .num{width:20px;height:20px;font-size:11px}
+  .proj-head{margin-bottom:4px}
+  .proj-head h3{font-size:12.5px}
+  .proj-body li,.tl-sub li{margin-top:2px;padding-left:15px}
+  .proj-date{font-size:10px;padding:1px 8px}
+  .timeline{padding-left:18px}
+  .timeline::before{left:4px}
+  .tl-item::before{left:-20px;width:10px;height:10px;border-width:2px;top:5px}
+  .tl-item{margin-bottom:10px}
+  .tl-head h3{font-size:12px}
+  .tl-company{margin:4px 0}
+  .tl-sub .label{margin:5px 0 1px}
+  footer{background:none;color:var(--muted);padding:10px 0;font-size:10px}
   footer b{color:var(--navy)}
-  a{color:var(--ink);text-decoration:none}
-  .proj-body li,.tl-card p,.edu-body p,.strength-card p,footer .fline{overflow-wrap:anywhere;word-break:break-word}
-  img,svg{max-width:100%}
 }
 </style>
 </head>
@@ -313,7 +300,8 @@ footer .fline{margin-top:6px}
 <header class="topnav">
   <div class="topnav-inner">
     <div class="brand">Hai Lei <span>· HAI LEI</span></div>
-    <nav aria-label="Page navigation"><a href="home-en.html">Home</a>
+    <nav aria-label="Page navigation">
+      <a href="home-en.html">Home</a>
       <a href="#advantage">Strengths</a>
       <a href="#education">Education</a>
       <a href="#training">Training</a>
@@ -321,24 +309,22 @@ footer .fline{margin-top:6px}
       <a href="#experience">Experience</a>
     </nav>
     <a class="btn-lang" href="resume.html" target="_blank" rel="noopener noreferrer">中文</a>
-    <a class="btn-print" href="resume-en.pdf" download="海磊简历_英文.pdf">Print / Save PDF</a>
-    <span class="nav-icons">
-      <a class="nav-icon" href="https://github.com/sealeos-git" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
-      <a class="nav-icon" href="https://gitee.com/sealeo" target="_blank" rel="noopener noreferrer" title="Gitee" aria-label="Gitee"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.984 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.016 0zm6.09 5.333c.328 0 .593.266.592.593v1.482a.594.594 0 0 1-.593.592H9.777c-.982 0-1.778.796-1.778 1.778v5.63c0 .327.266.592.593.592h5.63c.982 0 1.778-.796 1.778-1.778v-.296a.593.593 0 0 0-.592-.593h-4.15a.592.592 0 0 1-.592-.592v-1.482a.593.593 0 0 1 .593-.592h6.815c.327 0 .593.265.593.592v3.408a4 4 0 0 1-4 4H5.926a.593.593 0 0 1-.593-.593V9.778a4.444 4.444 0 0 1 4.445-4.444h8.296Z"/></svg></a>
-    </span>
+    <a class="btn-print" id="btnPrint" href="resume-en.pdf" download="HaiLei_Resume_EN.pdf" type="application/pdf">Print / Save PDF</a>
+    <span class="nav-icons"><a class="nav-icon" href="https://github.com/sealeos-git" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="nav-icon" href="https://gitee.com/sealeo" target="_blank" rel="noopener noreferrer" title="Gitee" aria-label="Gitee"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.984 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.016 0zm6.09 5.333c.328 0 .593.266.592.593v1.482a.594.594 0 0 1-.593.592H9.777c-.982 0-1.778.796-1.778 1.778v5.63c0 .327.266.592.593.592h5.63c.982 0 1.778-.796 1.778-1.778v-.296a.593.593 0 0 0-.592-.593h-4.15a.592.592 0 0 1-.592-.592v-1.482a.593.593 0 0 1 .593-.592h6.815c.327 0 .593.265.593.592v3.408a4 4 0 0 1-4 4H5.926a.593.593 0 0 1-.593-.593V9.778a4.444 4.444 0 0 1 4.445-4.444h8.296Z"/></svg></a></span>
   </div>
 </header>
 
 <header class="hero">
   <div class="hero-inner">
     <h1>Hai Lei</h1>
-    <span class="role">Target Role: AI Product Manager &amp; AI Application Development</span>
-    <p class="tagline">6 Years Digital Transformation Product Experience + 9 Years Engineering Industry Experience (15 years in total) ｜ Delivered 30+ Mid-to-Large Projects ｜ AI Product &amp; AI Application Development Lead ｜ Shipped a Q&amp;A Agent and RAG Knowledge Base</p>
+    <span class="role">Target Role: AI Product Manager</span>
+    <p class="tagline">15 Years in Digital Transformation × Engineering ｜ Delivered 30+ Mid-to-Large Projects ｜ Product Line Lead across AI · Unmanned Systems · Sensors</p>
 
     <div class="contact-grid">
       <div class="contact-item">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        <span><b>Phone</b><span class="phone-mask">188****6623</span><span class="phone-full">18823066623</span></span><button class="phone-toggle" type="button" aria-pressed="false" aria-label="Show full phone number" title="Show full phone number"><svg class="ico-eye" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><svg class="ico-eye-off" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg></button>
+        <span><b>Phone</b><span class="phone-val" data-phone="MTg4MjMwNjY2MjM=" data-mask="188******23">188******23</span></span>
+        <button type="button" class="phone-toggle" data-phone-toggle aria-expanded="false" aria-label="Show full phone number">Show</button>
       </div>
       <div class="contact-item">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
@@ -346,7 +332,7 @@ footer .fline{margin-top:6px}
       </div>
       <div class="contact-item">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        <span><b>Location</b>Foshan, Guangdong</span>
+        <span><b>Location</b>Nationwide (open to relocation)</span>
       </div>
       <div class="contact-item">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
@@ -356,7 +342,7 @@ footer .fline{margin-top:6px}
       <div class="contact-item"><span><b>Experience</b>15+ years</span></div>
     </div>
 
-    <div class="available"><span class="dot"></span>Available within a month ｜ Open to opportunities in the Greater Bay Area</div>
+    <div class="available"><span class="dot"></span>Available within a month ｜ Seeking opportunities nationwide</div>
   </div>
 </header>
 
@@ -368,18 +354,18 @@ footer .fline{margin-top:6px}
     <div class="strength-grid">
       <div class="strength-card">
         <h3><span class="num">01</span>Cross-Domain Experience &amp; Project Results</h3>
-        <p>6 years of digital transformation product experience + 9 years of engineering industry experience (15 years in total), serving as Product Manager, Solution Engineer, and Business Manager. Led the delivery of 30+ mid-to-large projects and received honors including the National Gold Craftsman Award. Consistently promoted with salary increases over the past 6 years.</p>
+        <p>15 years of combined experience in digital transformation (robotics industry) and engineering, serving as Product Manager, Solution Engineer, and Business Manager. Led the delivery of 30+ mid-to-large projects and received honors including the National Gold Craftsman Award. Consistently promoted with salary increases over the past 6 years. Since 2026, has independently led the water quality sensor product initiative, owning both product direction and business outcome.</p>
       </div>
       <div class="strength-card">
-        <h3><span class="num">02</span>Core Product &amp; Solution Capabilities</h3>
-        <p>Deep command of the underlying logic and frameworks of product R&amp;D; skilled in requirements analysis and product definition using SWOT, 5W2H, user journey mapping, and UML state analysis; capable of full-link delivery from product design to handover. Authored project initiation and delivery documents as a product manager and delivered nearly 100 solution presentations. With business knowledge in real estate and environmental protection, I excel at identifying digitalization opportunities in traditional industries.</p>
+        <h3><span class="num">02</span>Building Product Systems from 0 to 1</h3>
+        <p>Independently designed the entire system for a water quality sensor product line from scratch: product positioning and matrix tiering, technical architecture, R&amp;D stage gates, external collaboration boundaries, test verification, and cost modeling — producing a reviewable, auditable planning package. Deep command of product R&amp;D fundamentals; skilled in SWOT, 5W2H, user journey mapping, and UML state analysis; capable of full-link delivery from design to handover. With business knowledge in real estate and environmental protection, I excel at identifying digitalization opportunities in traditional industries.</p>
       </div>
       <div class="strength-card">
-        <h3><span class="num">03</span>AI Application Development &amp; Agent Building</h3>
+        <h3><span class="num">03</span>Artificial Intelligence Application</h3>
         <p>Proficient with domestic and international AI tools including Codex CLI, Trae CN, VSCode, and Claude Code; combined with product skills, capable of full-stack development and rapid delivery for small and mid-sized platforms. Hands-on RAG retrieval and local knowledge-base building; company-level AI product system experience; able to rapidly build agents based on Dify, vLLM, and LangChain/LangGraph; skilled at using LLMs and AI agents for team management and business enablement.</p>
       </div>
       <div class="strength-card">
-        <h3><span class="num">04</span>Department Management &amp; Industrialization Implementation</h3>
+        <h3><span class="num">04</span>Team Management &amp; Industrialization</h3>
         <p>Previously led a 20-person team and coordinated cross-department collaboration; skilled in Scrum agile development and team management with Feishu Bitable. Deep understanding of research commercialization and familiar with the processes and methods of industrialization.</p>
       </div>
       <div class="strength-card full">
@@ -399,7 +385,7 @@ footer .fline{margin-top:6px}
         <span class="major">Civil Engineering · Bachelor's Degree</span>
       </div>
       <div class="edu-body">
-        <p><b style="color:var(--navy)">Campus Experience:</b> Outstanding Graduate, Third-class Scholarship, 4 years as Youth League Branch Secretary.</p>
+        <p><b style="color:var(--navy)">Campus Experience:</b> Outstanding Graduate, Third-class Scholarship, 4 years as Youth League Branch Secretary, 1 year as a student Party liaison.</p>
         <p><b style="color:var(--navy)">Skills &amp; Certificates:</b> Agent development (Dify / LangChain / LangGraph / vLLM), RAG retrieval &amp; vector database (Milvus + Embedding / Rerank), prompt optimization &amp; model evaluation, BIM technology application, AI Trainer Level 3, cross-domain technology integration and project management, Intermediate Engineer title, CET-6, and light drone safety operation certification.</p>
       </div>
     </div>
@@ -416,7 +402,7 @@ footer .fline{margin-top:6px}
       </div>
       <ul class="train-list">
         <li><b style="color:var(--ink)">Core Courses:</b> AI training camp, AI smart hardware camp, low-altitude economy camp</li>
-        <li><b style="color:var(--ink)">Certificates:</b> Light civil drone operation certification, AI Trainer Level 3</li>
+        <li><b style="color:var(--ink)">Certificates:</b> Civil drone operation certification, AI Trainer Level 3</li>
         <li><b style="color:var(--ink)">Research Reports:</b> Low-altitude drone inspection of Wuhan Liangzi Lake Reservoir, DJI Dock smart city promotion, analysis of Guangzhou's low-altitude industry development</li>
       </ul>
     </div>
@@ -426,6 +412,21 @@ footer .fline{margin-top:6px}
   <section id="projects">
     <div class="sec-head"><h2>Projects</h2><span class="en">Project Experience</span></div>
     <div class="proj-list">
+
+      <article class="proj-card">
+        <div class="proj-head">
+          <span class="proj-date">2026.12 – Present</span>
+          <h3>Water Quality Sensor Product R&amp;D System Build-Out</h3>
+          <span class="proj-role">Product Manager · 0-to-1 System Design</span>
+        </div>
+        <ul class="proj-body">
+          <li><b>System Built from Scratch:</b> Solely responsible for the water quality sensor product initiative; single-handedly designed product positioning, product matrix tiering, technical architecture and interfaces, R&amp;D process and stage gates, external collaboration boundaries, test verification, delivery and O&amp;M, and cost modeling. Delivered the 15-chapter <i>Product System Master Plan V2.1</i> plus three companion documents (Master Schedule &amp; Milestones, Budget Framework &amp; Business Case, Product Catalog), owning both product direction and business outcome.</li>
+          <li><b>Scope &amp; Boundaries:</b> Planned six integrated product categories (conductivity, ORP, level, COD, rainfall, flow), self-developed mounting accessories, and purchased RTU/edge acquisition terminals. Established the principle of "buy what procurement can solve, design what determines installation and O&amp;M experience" — all sensing elements outsourced with a component library and selection methodology, mounting accessories developed in-house.</li>
+          <li><b>Roadmap &amp; Cadence Control:</b> Designed a four-stage mainline (product integration G1 → accessory R&amp;D for O&amp;M cost reduction G2 → precise cost accounting G3 → next-phase direction G4) with stage-gate reviews; no release of tooling, molds, pilot batches, or purchase commitments until the prior gate passes, keeping limited resources on validated directions.</li>
+          <li><b>Translating Standards into Product Language:</b> Decomposed GB/T 47884—2026 requirements — point density, complex flow conditions, data backfill after power loss, and ≤3-month calibration cycle — into product specifications, test methods, and acceptance criteria; clarified that a recommended national standard is not a mandatory market-access threshold, avoiding standards-as-selling-point claims.</li>
+          <li><b>Business Model:</b> Established two cost ledgers — per-site construction cost and per-site annual O&amp;M cost — factoring the rigid cost of ≤3-month calibration cycles (site visits, consumables) into the pricing model, providing a recomputable basis for quotation and margin protection.</li>
+        </ul>
+      </article>
 
       <article class="proj-card">
         <div class="proj-head">
@@ -475,7 +476,7 @@ footer .fline{margin-top:6px}
         <div class="proj-head">
           <span class="proj-date">2025.12 – Present</span>
           <h3>Water Ecology Monitoring / Restoration USV</h3>
-          <span class="proj-role">Product Lead</span>
+          <span class="proj-role">Product Owner</span>
         </div>
         <ul class="proj-body">
           <li>Led requirements research and user interviews; defined the product architecture and R&amp;D roadmap with clear milestones and resource planning.</li>
@@ -587,6 +588,7 @@ footer .fline{margin-top:6px}
             <span class="label">Key Responsibilities</span>
             <ul>
               <li><b>Product Lifecycle Management:</b> Led full lifecycle management of the AI + unmanned product line.</li>
+              <li><b>Sensor Product Initiative (from Dec 2026):</b> Single-handedly built the water quality sensor product R&amp;D system from scratch; as product manager, accountable for product definition, roadmap cadence, cost basis, and external delivery.</li>
               <li><b>Product Design:</b> Empowered core business through satellites, USVs, drones, AI agents, and digital platforms.</li>
               <li><b>Technology:</b> Explored cutting-edge AI harness capabilities and built an enterprise-level AI business platform leveraging the environmental engineering background; identified market breakthroughs and enhanced the company's technology strength.</li>
             </ul>
@@ -601,7 +603,7 @@ footer .fline{margin-top:6px}
             <h3>Jiantai Construction Co., Ltd. (Huafa Group Subsidiary)</h3>
           </div>
           <div class="tl-title">Solution Engineer</div>
-          <p class="tl-company">Founded in 2018, a leading state-owned construction enterprise; won 47 projects in 2023 totaling RMB 12.123 billion, covering infrastructure, photovoltaics, and other fields.</p>
+          <p class="tl-company">Founded in 2018, a leading state-owned construction enterprise; won 47 projects in 2023 totaling RMB 12.123 billion, covering infrastructure, photovoltaics, and other fields (including RMB 610 million in Huafa Group construction and RMB 1.35 billion in PV projects).</p>
           <div class="tl-sub">
             <span class="label">Key Responsibilities</span>
             <ul>
@@ -626,7 +628,7 @@ footer .fline{margin-top:6px}
             <h3>Bozhilin Digital Technology (Construction Robotics Leader)</h3>
           </div>
           <div class="tl-title">Product Manager &amp; Solution Engineer</div>
-          <p class="tl-company">A wholly-owned subsidiary of a Fortune Global 500 company, focused on construction robots, BIM digitalization, and new industrialization. Developed 50+ construction robots with 32 commercialized; delivered 1,600+ units across 600+ projects in 30 provinces.</p>
+          <p class="tl-company">A wholly-owned subsidiary of a Fortune Global 500 company, founded in 2018 and focused on construction robots, BIM digitalization, and new industrialization. Built full-cycle smart construction solutions; developed 50+ construction robots with 32 commercialized; delivered 1,600+ units across 600+ projects in 30 provinces, covering over 10 million m² of construction area.</p>
           <div class="tl-sub">
             <span class="label">Key Responsibilities</span>
             <ul>
@@ -652,7 +654,7 @@ footer .fline{margin-top:6px}
             <h3>Shengzun Construction (Group Revenue ~RMB 10 Billion)</h3>
           </div>
           <div class="tl-title">Civil Engineering Supervisor &amp; BIM Chief Engineer</div>
-          <p class="tl-company">A company under China Aoyang, holding Grade-1 general construction contracting qualification, focused on residential, municipal, and decoration sectors.</p>
+          <p class="tl-company">Nanjing Shengzun Construction Engineering Co., Ltd. under China Aoyang, founded in 2018 with Grade-1 general construction contracting qualification, focused on residential, municipal, and decoration sectors.</p>
           <div class="tl-sub">
             <span class="label">Key Responsibilities &amp; Achievements</span>
             <ul>
@@ -672,7 +674,7 @@ footer .fline{margin-top:6px}
             <h3>Jinhuihua Group (First Private Special-Grade Contractor in Guangdong)</h3>
           </div>
           <div class="tl-title">Technician</div>
-          <p class="tl-company">Holds 28 qualifications including Special-Grade general construction contracting and Grade-A design (including civil defense). Operations cover 24 provinces and municipalities; received 12 national quality awards and 107 provincial/ministerial awards.</p>
+          <p class="tl-company">Founded in 1999 with 28 qualifications including Special-Grade general construction contracting and Grade-A design (including civil defense). As of 2024, operations covered 24 provinces and municipalities; landmark projects include Jiangmen Central Hospital (120,000 m²) and Zhongshan Memorial High School (80,000 m²); received 12 national quality awards and 107 provincial/ministerial awards.</p>
           <div class="tl-sub">
             <span class="label">Key Responsibilities &amp; Achievements</span>
             <ul>
@@ -689,13 +691,49 @@ footer .fline{margin-top:6px}
 </main>
 
 <footer>
-  <b>Hai Lei · AI Product Manager &amp; AI Application Development</b>
-  <div class="fline">Phone: <span class="phone-mask">188****6623</span><span class="phone-full">18823066623</span> ｜ Email: hllhk12345@163.com ｜ Location: Greater Bay Area</div>
+  <b>Hai Lei · AI Product Manager</b>
+  <div class="fline">Phone: <span class="phone-val" data-phone="MTg4MjMwNjY2MjM=" data-mask="188******23">188******23</span><button type="button" class="phone-toggle" data-phone-toggle aria-expanded="false" aria-label="Show full phone number">Show</button> ｜ Email: hllhk12345@163.com ｜ Location: Nationwide</div>
 </footer>
 
 <script>
 (function(){
   try{
+
+    /* ---- Phone masking: hide middle 6 digits by default, click the button to reveal ---- */
+    var phoneVals=document.querySelectorAll('.phone-val');
+    var phoneBtns=document.querySelectorAll('[data-phone-toggle]');
+    var phoneShown=false;
+    function renderPhone(){
+      phoneVals.forEach(function(el){
+        var txt;
+        if(phoneShown){
+          txt='';
+          try{ txt=window.atob(el.getAttribute('data-phone')||''); }catch(e){ txt=''; }
+          if(!txt){ txt=el.getAttribute('data-mask')||''; }
+        }else{
+          txt=el.getAttribute('data-mask')||'';
+        }
+        el.textContent=txt;
+      });
+      phoneBtns.forEach(function(b){
+        b.textContent=phoneShown?'Hide':'Show';
+        b.setAttribute('aria-expanded',phoneShown?'true':'false');
+        b.setAttribute('aria-label',phoneShown?'Hide phone number':'Show full phone number');
+      });
+    }
+    phoneBtns.forEach(function(b){
+      b.addEventListener('click',function(){ phoneShown=!phoneShown; renderPhone(); });
+    });
+    /* Reveal the real number before printing / exporting PDF, then restore */
+    var phoneShownBeforePrint=false;
+    window.addEventListener('beforeprint',function(){
+      phoneShownBeforePrint=phoneShown;
+      if(!phoneShown){ phoneShown=true; renderPhone(); }
+    });
+    window.addEventListener('afterprint',function(){
+      phoneShown=phoneShownBeforePrint; renderPhone();
+    });
+
     var links=document.querySelectorAll('.topnav nav a[href^="#"]');
     links.forEach(function(a){
       a.addEventListener('click',function(e){
@@ -711,10 +749,6 @@ footer .fline{margin-top:6px}
     /* Static content remains fully readable if scripts fail */
   }
 })();
-</script>
-
-<script>
-(function(){var b=document.querySelector(".phone-toggle");if(!b)return;var bd=document.body;function set(on){bd.classList.toggle("phone-on",on);b.setAttribute("aria-pressed",on?"true":"false");b.setAttribute("aria-label",(on?"Hide":"Show")+"full phone number");b.setAttribute("title",(on?"Hide":"Show")+" full phone number");}b.addEventListener("click",function(){set(!bd.classList.contains("phone-on"));});})();
 </script>
 </body>
 </html>

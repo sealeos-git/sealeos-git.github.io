@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>海磊简历 · AI产品经理&amp;AI应用开发</title>
+<title>海磊 · AI产品经理简历</title>
 <style>
 :root{
   --navy:#0e2a47;
@@ -56,17 +56,18 @@ ul{list-style:none}
 }
 .topnav nav a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
 .btn-print{
-  border:1px solid var(--accent);background:var(--accent);color:#fff;
+  display:inline-block;border:1px solid var(--accent);background:var(--accent);color:#fff;
   font-family:inherit;font-size:13px;padding:6px 14px;border-radius:6px;cursor:pointer;
-  transition:background .2s;
+  transition:background .2s;text-decoration:none;line-height:1.4;text-align:center;white-space:nowrap;
 }
-.btn-print:hover{background:#1858c4}
+.btn-print:hover{background:#1858c4;color:#fff;text-decoration:none}
 .btn-lang{
   display:inline-block;border:1px solid var(--accent);background:#fff;color:var(--accent);
   font-family:inherit;font-size:13px;padding:6px 14px;border-radius:6px;cursor:pointer;
   transition:background .2s;text-decoration:none;line-height:1.4;
 }
 .btn-lang:hover{background:var(--accent-soft);text-decoration:none}
+.btn-print:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .nav-icons{display:inline-flex;align-items:center;gap:2px}
 .nav-icon{
   display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
@@ -74,7 +75,7 @@ ul{list-style:none}
 }
 .nav-icon:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
 .nav-icon svg{display:block;width:20px;height:20px;fill:currentColor}
-.btn-print:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
 
 /* ---------- 头部 ---------- */
 .hero{
@@ -104,6 +105,18 @@ ul{list-style:none}
 .contact-item .ico{flex:none;width:18px;height:18px;color:#7db4ff}
 .contact-item b{color:rgba(255,255,255,.6);font-weight:400;margin-right:4px}
 .contact-item a{color:#fff}
+.phone-val{letter-spacing:.4px;font-variant-numeric:tabular-nums}
+.phone-toggle{
+  margin-left:auto;flex:none;cursor:pointer;font-family:inherit;
+  background:rgba(125,180,255,.16);color:#9cc6ff;
+  border:1px solid rgba(125,180,255,.38);border-radius:11px;
+  padding:2px 10px;font-size:11px;line-height:1.7;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.phone-toggle:hover{background:#7db4ff;color:#0e2a47;border-color:#7db4ff}
+.phone-toggle:focus-visible{outline:2px solid #7db4ff;outline-offset:2px}
+footer .phone-toggle{margin-left:6px;background:rgba(125,180,255,.12);color:#7db4ff;border-color:rgba(125,180,255,.3);padding:1px 8px;font-size:10.5px}
+footer .phone-toggle:hover{background:#7db4ff;color:#0e2a47}
 .available{
   margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;
   background:rgba(14,154,167,.25);border:1px solid rgba(94,234,212,.4);
@@ -224,6 +237,7 @@ footer .fline{margin-top:6px}
 /* ---------- 响应式 ---------- */
 @media (max-width:860px){
   .hero h1{font-size:32px}
+  .nav-icons{display:none}
   .contact-grid{grid-template-columns:repeat(2,1fr)}
   .strength-grid{grid-template-columns:1fr}
   .topnav nav{display:none}
@@ -234,79 +248,53 @@ footer .fline{margin-top:6px}
   .contact-grid{grid-template-columns:1fr}
   .proj-card,.tl-card,.strength-card,.edu-card,.train-card{padding:18px}
   .hero h1{font-size:28px;letter-spacing:2px}
-  .nav-icon{width:34px;height:34px}
-  .nav-icon svg{width:17px;height:17px}
 }
 
 /* ---------- 打印 ---------- */
-@media (max-width:560px){
-  .topnav-inner{height:auto;min-height:52px;flex-wrap:wrap;padding:8px 12px;gap:6px}
-  .brand{flex:1 1 100%;margin-right:0;font-size:14px;letter-spacing:.5px}
-  .btn-lang,.btn-print{font-size:12.5px;padding:5px 12px}
-  .nav-icons{margin-left:auto;gap:0}
-  .hero .role{font-size:14px;letter-spacing:1px;padding:4px 12px}
-  .available{font-size:12.5px;padding:5px 12px}
-  .proj-body li,.edu-body p,.train-list li,.strength-card p,.tl-card p,footer .fline{overflow-wrap:break-word}
-}
-/* ---------- 电话显示/隐藏 ---------- */
-.phone-full{display:none}
-.phone-on .phone-mask{display:none}
-.phone-on .phone-full{display:inline}
-.phone-toggle{margin-left:8px;flex:none;flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;padding:0;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.08);color:#e2eafa;border-radius:50%;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.phone-toggle svg{width:15px;height:15px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.phone-toggle .ico-eye{display:none}
-.phone-on .phone-toggle .ico-eye{display:block}
-.phone-on .phone-toggle .ico-eye-off{display:none}
-.phone-toggle:hover{background:rgba(125,180,255,.18);color:#7db4ff;border-color:rgba(125,180,255,.7)}
-.phone-toggle:focus-visible{outline:2px solid #7db4ff;outline-offset:2px}
 @media print{
-  @page{size:A4;margin:10mm 12mm}
-  html,body{background:#fff}
-  body{font-size:9.5pt;line-height:1.45;color:var(--ink)}
-  .topnav,.nav-icons,.btn-print,.btn-lang,.available,.phone-toggle{display:none !important}
-  .phone-mask{display:none !important}
-  .phone-full{display:inline !important}
+  @page{size:A4;margin:14mm 13mm}
+  body{background:#fff;font-size:11.5px;line-height:1.55}
+  .topnav,.nav-icons,.btn-print,.available{display:none !important}
+  .phone-toggle{display:none !important}
+  .phone-val{letter-spacing:0}
   html{scroll-padding-top:0}
-  main{max-width:100%;padding:0;margin:0}
-  p,li{orphans:2;widows:2}
-  section{margin:0 0 6mm;break-inside:auto;page-break-inside:auto}
-  .sec-head{margin-bottom:3px;break-after:avoid;page-break-after:avoid}
-  .sec-head h2{font-size:12pt}
-  .sec-head h2::before{height:12pt;width:4px}
-  .sec-head .en{font-size:7.6pt}
   .hero{background:none;color:var(--ink)}
   .hero::after{display:none}
-  .hero-inner{padding:0 0 3px;max-width:100%}
-  .hero h1{font-size:19pt;color:var(--navy);letter-spacing:2px}
-  .hero .role{font-size:9pt;color:var(--ink);border-color:var(--line);padding:2px 10px;margin-top:4px}
-  .hero .tagline{display:none}
-  .contact-grid{margin-top:5px;background:var(--line);border-color:var(--line);grid-template-columns:repeat(3,1fr)}
-  .contact-item{background:#fff;padding:2px 8px;font-size:8.2pt;color:var(--ink)}
-  .contact-item .ico{color:var(--accent);width:10px;height:10px}
+  .hero-inner{padding:0 0 8px;max-width:100%}
+  .hero h1{font-size:26px;color:var(--navy);letter-spacing:2px}
+  .hero .role{font-size:12.5px;color:var(--ink);border-color:var(--line);padding:2px 12px;margin-top:8px}
+  .hero .tagline{display:block;font-size:10.5px;color:var(--muted);margin-top:6px}
+  .contact-grid{margin-top:14px;background:var(--line);border-color:var(--line)}
+  .contact-item{background:#fff;padding:5px 10px;font-size:10.5px;color:var(--ink)}
+  .contact-item .ico{color:var(--accent)}
   .contact-item b{color:var(--muted)}
   .contact-item a{color:var(--ink)}
-  .strength-grid{grid-template-columns:1fr 1fr;gap:4mm}
-  .strength-card,.proj-card,.tl-card,.edu-card,.train-card{box-shadow:none;border:1px solid var(--line);padding:3.2mm 3.6mm;break-inside:avoid;page-break-inside:avoid}
-  .strength-card h3{font-size:9.4pt;margin-bottom:1px}
-  .strength-card .num{width:16px;height:16px;font-size:8.4pt}
-  .strength-card p,.proj-body li,.tl-sub li,.edu-body,.train-list{font-size:9pt;line-height:1.42}
-  .proj-list{gap:4mm}
-  .proj-head{margin-bottom:2px}
-  .proj-head h3{font-size:9.6pt}
-  .proj-body li,.tl-sub li{margin-top:1px;padding-left:12px;break-inside:avoid}
-  .proj-date{font-size:7.6pt;padding:1px 5px}
-  .timeline{padding-left:15px}
-  .timeline::before{left:3px}
-  .tl-item{margin-bottom:4mm;break-inside:avoid;page-break-inside:avoid}
-  .tl-item::before{left:-17px;width:8px;height:8px;border-width:2px;top:4px}
-  .tl-head h3{font-size:9.4pt}
-  .tl-company{margin:2px 0}
-  .tl-sub .label{margin:3px 0 1px}
-  footer{background:none;color:var(--muted);padding:4px 0 0;font-size:7.6pt;border-top:1px solid var(--line);margin-top:4px}
+  main{padding:0;max-width:100%}
+  section{margin-bottom:14px}
+  .sec-head{break-after:avoid;break-inside:avoid}
+  .sec-head{margin-bottom:8px}
+  .sec-head h2{font-size:15px}
+  .sec-head h2::before{height:15px;width:4px}
+  .strength-grid{gap:8px}
+  .strength-card,.proj-card,.tl-card,.edu-card,.train-card{
+    box-shadow:none;border:1px solid var(--line);padding:10px 12px;break-inside:avoid;
+  }
+  .strength-card h3{font-size:12px;margin-bottom:2px}
+  .strength-card p,.proj-body li,.tl-sub li,.edu-body,.train-list{font-size:10.8px}
+  .strength-card .num{width:20px;height:20px;font-size:11px}
+  .proj-head{margin-bottom:4px}
+  .proj-head h3{font-size:12.5px}
+  .proj-body li,.tl-sub li{margin-top:2px;padding-left:15px}
+  .proj-date{font-size:10px;padding:1px 8px}
+  .timeline{padding-left:18px}
+  .timeline::before{left:4px}
+  .tl-item::before{left:-20px;width:10px;height:10px;border-width:2px;top:5px}
+  .tl-item{margin-bottom:10px}
+  .tl-head h3{font-size:12px}
+  .tl-company{margin:4px 0}
+  .tl-sub .label{margin:5px 0 1px}
+  footer{background:none;color:var(--muted);padding:10px 0;font-size:10px}
   footer b{color:var(--navy)}
-  a{color:var(--ink);text-decoration:none}
-  .proj-body li,.tl-card p,.edu-body p,.strength-card p,footer .fline{overflow-wrap:anywhere;word-break:break-word}
-  img,svg{max-width:100%}
 }
 </style>
 </head>
@@ -315,7 +303,8 @@ footer .fline{margin-top:6px}
 <header class="topnav">
   <div class="topnav-inner">
     <div class="brand">海磊 <span>· HAI LEI</span></div>
-    <nav aria-label="页面导航"><a href="index.html">首页</a>
+    <nav aria-label="页面导航">
+      <a href="index.html">首页</a>
       <a href="#advantage">个人优势</a>
       <a href="#education">教育经历</a>
       <a href="#training">培训经历</a>
@@ -323,24 +312,22 @@ footer .fline{margin-top:6px}
       <a href="#experience">工作经历</a>
     </nav>
     <a class="btn-lang" href="en.html" target="_blank" rel="noopener noreferrer">English</a>
-    <a class="btn-print" href="resume-zh.pdf" download="海磊简历_中文.pdf">打印 / 保存PDF</a>
-    <span class="nav-icons">
-      <a class="nav-icon" href="https://github.com/sealeos-git" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
-      <a class="nav-icon" href="https://gitee.com/sealeo" target="_blank" rel="noopener noreferrer" title="Gitee" aria-label="Gitee"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.984 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.016 0zm6.09 5.333c.328 0 .593.266.592.593v1.482a.594.594 0 0 1-.593.592H9.777c-.982 0-1.778.796-1.778 1.778v5.63c0 .327.266.592.593.592h5.63c.982 0 1.778-.796 1.778-1.778v-.296a.593.593 0 0 0-.592-.593h-4.15a.592.592 0 0 1-.592-.592v-1.482a.593.593 0 0 1 .593-.592h6.815c.327 0 .593.265.593.592v3.408a4 4 0 0 1-4 4H5.926a.593.593 0 0 1-.593-.593V9.778a4.444 4.444 0 0 1 4.445-4.444h8.296Z"/></svg></a>
-    </span>
+    <a class="btn-print" id="btnPrint" href="resume-zh.pdf" download="海磊简历_中文.pdf" type="application/pdf">打印 / 保存PDF</a>
+    <span class="nav-icons"><a class="nav-icon" href="https://github.com/sealeos-git" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="nav-icon" href="https://gitee.com/sealeo" target="_blank" rel="noopener noreferrer" title="Gitee" aria-label="Gitee"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.984 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.016 0zm6.09 5.333c.328 0 .593.266.592.593v1.482a.594.594 0 0 1-.593.592H9.777c-.982 0-1.778.796-1.778 1.778v5.63c0 .327.266.592.593.592h5.63c.982 0 1.778-.796 1.778-1.778v-.296a.593.593 0 0 0-.592-.593h-4.15a.592.592 0 0 1-.592-.592v-1.482a.593.593 0 0 1 .593-.592h6.815c.327 0 .593.265.593.592v3.408a4 4 0 0 1-4 4H5.926a.593.593 0 0 1-.593-.593V9.778a4.444 4.444 0 0 1 4.445-4.444h8.296Z"/></svg></a></span>
   </div>
 </header>
 
 <header class="hero">
   <div class="hero-inner">
     <h1>海 磊</h1>
-    <span class="role">意向岗位：AI产品经理&amp;AI应用开发</span>
-    <p class="tagline">6 年数字化转型产品经验 + 9 年工程行业经验（合计 15 年）｜ 主导交付 30+ 大中型项目 ｜ AI 产品与 AI 应用开发负责人 ｜ 已落地问答智能体与 RAG 知识库</p>
+    <span class="role">意向岗位：AI 产品经理</span>
+    <p class="tagline">15年数字化转型 × 工程领域复合经验 ｜ 主导交付 30+ 大中型项目 ｜ AI · 无人化 · 传感器产品线负责人</p>
 
     <div class="contact-grid">
       <div class="contact-item">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        <span><b>电话</b><span class="phone-mask">188****6623</span><span class="phone-full">18823066623</span></span><button class="phone-toggle" type="button" aria-pressed="false" aria-label="显示完整手机号" title="显示完整手机号"><svg class="ico-eye" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><svg class="ico-eye-off" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg></button>
+        <span><b>电话</b><span class="phone-val" data-phone="MTg4MjMwNjY2MjM=" data-mask="188******23">188******23</span></span>
+        <button type="button" class="phone-toggle" data-phone-toggle aria-expanded="false" aria-label="显示完整手机号码">显示</button>
       </div>
       <div class="contact-item">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
@@ -348,7 +335,7 @@ footer .fline{margin-top:6px}
       </div>
       <div class="contact-item">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        <span><b>地点</b>佛山禅城</span>
+        <span><b>地点</b>全国（可到岗）</span>
       </div>
       <div class="contact-item">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
@@ -360,7 +347,7 @@ footer .fline{margin-top:6px}
       <div class="contact-item"><span><b>经验</b>15+ 年</span></div>
     </div>
 
-    <div class="available"><span class="dot"></span>目前状态：月内可到岗，求职地点：大湾区</div>
+    <div class="available"><span class="dot"></span>目前状态：月内可到岗，求职地点：全国</div>
   </div>
 </header>
 
@@ -372,14 +359,14 @@ footer .fline{margin-top:6px}
     <div class="strength-grid">
       <div class="strength-card">
         <h3><span class="num">01</span>跨领域复合经验与项目成果</h3>
-        <p>具备 6 年数字化转型产品经验 + 9 年工程行业经验（合计 15 年），担任产品经理、解决方案工程师、业务经理等职位，主导并交付 30 余个大中型项目，获国家金匠奖等多项荣誉，个人业绩优秀，最近 6 年均实现升职加薪。</p>
+        <p>具备 15 年数字化转型（机器人行业）+ 工程领域复合经验，担任产品经理、解决方案工程师、业务经理等职位，主导并交付 30 余个大中型项目，获国家金匠奖等多项荣誉，个人业绩优秀，最近 6 年均实现升职加薪。2026 年起独立牵头水质传感器产品专项，对产品发展方向与经营结果负责。</p>
       </div>
       <div class="strength-card">
-        <h3><span class="num">02</span>产品与解决方案核心能力</h3>
-        <p>精通产品研发的底层逻辑和框架，擅长使用 SWOT、5W2H、用户旅程图、UML 状态分析等进行需求分析和产品定义，可实现从产品设计方案到交付的全链路工作；以产品经理身份编写研发项目立项文件和交付文件，完成近百次方案讲解；具备房地产和环保行业业务知识背景，擅于从传统业务中发现数字化机会。</p>
+        <h3><span class="num">02</span>产品体系从 0 到 1 搭建能力</h3>
+        <p>独立完成水质传感器产品线从 0 到 1 的体系设计：产品定位与矩阵分级、技术架构、研发阶段闸门、外部协作边界、测试验证与成本测算，形成可评审、可追责的完整规划文件。精通产品研发底层逻辑，擅长 SWOT、5W2H、用户旅程图、UML 状态分析等需求分析与产品定义方法，可实现从方案设计到交付的全链路落地；具备房地产与环保行业业务背景，擅于从传统业务中发现数字化机会。</p>
       </div>
       <div class="strength-card">
-        <h3><span class="num">03</span>AI 应用开发与智能体搭建能力</h3>
+        <h3><span class="num">03</span>人工智能应用能力</h3>
         <p>精通 Codex CLI、Trae CN、VSCode、Claude Code 等国内外 AI 工具，结合产品技能可进行中小型平台的全栈开发和需求快速落地；掌握 RAG 检索和知识库本地搭建能力；有公司级 AI 产品体系建设经验，可快速搭建基于 Dify、vLLM 和 LangChain/LangGraph 框架的智能体，善于使用 LLM 和 AI Agent 进行团队管理和业务驱动。</p>
       </div>
       <div class="strength-card">
@@ -430,6 +417,21 @@ footer .fline{margin-top:6px}
   <section id="projects">
     <div class="sec-head"><h2>项目经历</h2><span class="en">Projects</span></div>
     <div class="proj-list">
+
+      <article class="proj-card">
+        <div class="proj-head">
+          <span class="proj-date">2026.12 – 至今</span>
+          <h3>水质传感器产品研发体系建设</h3>
+          <span class="proj-role">产品经理 · 从 0 到 1 体系搭建</span>
+        </div>
+        <ul class="proj-body">
+          <li><b>从 0 搭建体系：</b>独立承担水质传感器产品专项，一人完成产品定位、产品矩阵分级、技术架构与接口、研发流程与阶段闸门、外部协作边界、测试验证、交付运维到成本测算的全套体系设计，产出《产品体系建设总体规划 V2.1》（00—14 共 15 章）及总计划与里程碑、预算框架与经营测算、产品图册三份配套文件，对产品发展方向与经营结果负责。</li>
+          <li><b>产品范围与边界：</b>规划电导率、ORP、液位、COD、雨量、流量六类集成产品＋自研安装配套件＋采购 RTU/边缘采集终端；确立"能用采购解决的坚决买，能决定装拆与运维体验的自己设计"——传感元件全部外采并建立元件库与选型方法论，安装配套件自研。</li>
+          <li><b>路线与节奏控制：</b>设计"产品集成（G1）→ 配套研发降运维（G2）→ 精准成本核算（G3）→ 迭代方向决策（G4）"四步主线与阶段评审机制，上一阶段未通过不释放下一阶段的试模、开模、小批与采购承诺，把有限资源锁在验证过的方向上。</li>
+          <li><b>标准转化为产品语言：</b>将 GB/T 47884—2026《城镇排水管网数字化通用技术要求》中的布点密度、复杂工况适应、断电续传、≤3 个月校准周期四项要求，拆解为产品规格、测试方法与验收依据，并厘清"推荐性标准不等于强制准入"的对外口径，避免把标准当卖点。</li>
+          <li><b>经营口径：</b>建立单点位建设成本与单点位年运维成本两本账，把 ≤3 个月校准周期带来的上门频次与耗材刚性成本纳入报价模型，为报价与毛利兜底提供可复算依据。</li>
+        </ul>
+      </article>
 
       <article class="proj-card">
         <div class="proj-head">
@@ -591,6 +593,7 @@ footer .fline{margin-top:6px}
             <span class="label">主要工作</span>
             <ul>
               <li><b>产品全生命周期管理：</b>负责主导 AI + 无人化产品线的全生命周期管理。</li>
+              <li><b>传感器产品专项（2026.12 起）：</b>一人从 0 搭建水质传感器产品研发体系，作为产品经理对产品定义、路线节奏、成本口径与对外交付负责。</li>
               <li><b>产品设计：</b>利用卫星 + 无人船 + 无人机 + AI 智能体 + 数字化平台赋能核心业务。</li>
               <li><b>技术总结：</b>探索前沿 AI Harness 能力，结合环保工程背景，建立企业级 AI 业务平台体系，寻找市场突破点并提升公司科技实力。</li>
             </ul>
@@ -693,13 +696,49 @@ footer .fline{margin-top:6px}
 </main>
 
 <footer>
-  <b>海磊 · AI产品经理 &amp; AI应用开发</b>
-  <div class="fline">电话：<span class="phone-mask">188****6623</span><span class="phone-full">18823066623</span> ｜ 邮箱：hllhk12345@163.com ｜ 求职地点：大湾区</div>
+  <b>海磊 · AI 产品经理</b>
+  <div class="fline">电话：<span class="phone-val" data-phone="MTg4MjMwNjY2MjM=" data-mask="188******23">188******23</span><button type="button" class="phone-toggle" data-phone-toggle aria-expanded="false" aria-label="显示完整手机号码">显示</button> ｜ 邮箱：hllhk12345@163.com ｜ 求职地点：全国</div>
 </footer>
 
 <script>
 (function(){
   try{
+
+    /* ---- 电话号码脱敏：默认隐藏中间 6 位，点右侧按钮显示真实号码 ---- */
+    var phoneVals=document.querySelectorAll('.phone-val');
+    var phoneBtns=document.querySelectorAll('[data-phone-toggle]');
+    var phoneShown=false;
+    function renderPhone(){
+      phoneVals.forEach(function(el){
+        var txt;
+        if(phoneShown){
+          txt='';
+          try{ txt=window.atob(el.getAttribute('data-phone')||''); }catch(e){ txt=''; }
+          if(!txt){ txt=el.getAttribute('data-mask')||''; }
+        }else{
+          txt=el.getAttribute('data-mask')||'';
+        }
+        el.textContent=txt;
+      });
+      phoneBtns.forEach(function(b){
+        b.textContent=phoneShown?'隐藏':'显示';
+        b.setAttribute('aria-expanded',phoneShown?'true':'false');
+        b.setAttribute('aria-label',phoneShown?'隐藏手机号码':'显示完整手机号码');
+      });
+    }
+    phoneBtns.forEach(function(b){
+      b.addEventListener('click',function(){ phoneShown=!phoneShown; renderPhone(); });
+    });
+    /* 打印 / 导出 PDF 前自动展开真实号码，打印后恢复原状态 */
+    var phoneShownBeforePrint=false;
+    window.addEventListener('beforeprint',function(){
+      phoneShownBeforePrint=phoneShown;
+      if(!phoneShown){ phoneShown=true; renderPhone(); }
+    });
+    window.addEventListener('afterprint',function(){
+      phoneShown=phoneShownBeforePrint; renderPhone();
+    });
+
     // 页内导航平滑滚动（原生降级：无 JS 时浏览器直接跳转锚点）
     var links=document.querySelectorAll('.topnav nav a[href^="#"]');
     links.forEach(function(a){
@@ -716,10 +755,6 @@ footer .fline{margin-top:6px}
     /* 脚本异常时静态内容保持完整可读 */
   }
 })();
-</script>
-
-<script>
-(function(){var b=document.querySelector(".phone-toggle");if(!b)return;var bd=document.body;function set(on){bd.classList.toggle("phone-on",on);b.setAttribute("aria-pressed",on?"true":"false");b.setAttribute("aria-label",(on?"隐藏":"显示")+"完整手机号");b.setAttribute("title",(on?"隐藏":"显示")+"完整手机号");}b.addEventListener("click",function(){set(!bd.classList.contains("phone-on"));});})();
 </script>
 </body>
 </html>
